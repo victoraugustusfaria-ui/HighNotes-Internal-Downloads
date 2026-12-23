@@ -1,0 +1,42 @@
+name: Bug report
+description: Something is broken or behaves in a way you did not expect.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. **This page is public:** take out note text, file names and e-mail addresses first.
+  - type: input
+    id: version
+    attributes:
+      label: HighNotes version
+      description: In the app, Settings, About. A tap on it copies it.
+      placeholder: "1.0.0 (1201)"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Device and system
+      placeholder: "Galaxy Tab S9, Android 15, or Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Open...
+        2. Tap...
+        3. See...
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?

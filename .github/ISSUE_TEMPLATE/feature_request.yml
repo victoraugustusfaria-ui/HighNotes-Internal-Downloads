@@ -1,0 +1,23 @@
+name: Feature request
+description: An idea that would make HighNotes better for you.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like HighNotes to do?
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: When would you use it?
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Android and Windows
+        - Android
+        - Windows
